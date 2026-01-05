@@ -1,0 +1,44 @@
+# ==========================================================
+# ParaGen v1.4 Configuration
+# ==========================================================
+
+settings:
+  # Выберите язык сообщений (ru или en)
+  language: "ru"
+
+  # Сколько чанков генерировать за один проход (тик)
+  # Рекомендуется: 20-60 (зависит от мощности процессора)
+  batch-size: 40
+
+  # Минимальный TPS, при котором плагин продолжает работу
+  # Если упадет ниже, генерация встанет на паузу
+  min-tps: 15.0
+
+  # Защита памяти (в процентах от выделенной RAM)
+  # Если память забита более чем на этот процент, плагин сделает паузу
+  max-ram-percent: 90
+
+messages:
+  ru:
+    prefix: "§6[ParaGen] §f"
+    startup-log: "Плагин успешно запущен! Чанки под контролем."
+    world-error: "§cМир не найден!"
+    start-msg: "Генерация запущена. Всего чанков: §e{chunks}"
+    stop-msg: "§cПроцесс остановлен. Прогресс сохранен."
+    finish-msg: "§aГенерация успешно завершена!"
+    help-header: "§e--- §6ParaGen Help §e---"
+    help-start: "§6/paragen start <мир> <x> <z> <радиус> §7- Запуск"
+    help-stop: "§6/paragen stop §7- Остановка"
+    progress-format: "§8[§7%s§8] §f%.1f%% §8| §eCPS: %.1f §8| §bETA: %s §8| §aTPS: %.1f"
+
+  en:
+    prefix: "§6[ParaGen] §f"
+    startup-log: "Plugin started successfully! Chunks are under control."
+    world-error: "§cWorld not found!"
+    start-msg: "Generation started. Total chunks: §e{chunks}"
+    stop-msg: "§cProcess stopped. Progress saved."
+    finish-msg: "§aGeneration completed successfully!"
+    help-header: "§e--- §6ParaGen Help §e---"
+    help-start: "§6/paragen start <world> <x> <z> <radius> §7- Start"
+    help-stop: "§6/paragen stop §7- Stop"
+    progress-format: "§8[§7%s§8] §f%.1f%% §8| §eCPS: %.1f §8| §bETA: %s §8| §aTPS: %.1f"

@@ -1,0 +1,15 @@
+name: ParaGen
+version: 1.4
+main: me.paragen.ParaGen
+api-version: 1.21
+author: AAr4ik
+description: Ultra-fast asynchronous world pre-generator with persistent storage.
+commands:
+  paragen:
+    description: Main command for ParaGen
+    usage: /paragen <start|stop|stats>
+    permission: paragen.admin
+permissions:
+  paragen.admin:
+    description: Allows use of ParaGen commands
+    default: op
